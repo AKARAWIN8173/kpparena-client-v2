@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.impeccable/review/
+preview.png
+*.log
+.env*
+!.env.example
+*.pem
+*.key

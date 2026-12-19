@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T03:46:43.742Z",
+  "title": "Design System: KPPARENA",
+  "extensions": {
+    "colorMeta": {
+      "blue": {
+        "role": "primary",
+        "displayName": "Blue",
+        "canonical": "#174fdb",
+        "tonalRamp": [
+          "color-mix(in oklch, #174fdb 24%, black)",
+          "color-mix(in oklch, #174fdb 41.6%, black)",
+          "color-mix(in oklch, #174fdb 60.800000000000004%, black)",
+          "color-mix(in oklch, #174fdb 78.4%, black)",
+          "color-mix(in oklch, #174fdb 64%, white)",
+          "color-mix(in oklch, #174fdb 44.800000000000004%, white)",
+          "color-mix(in oklch, #174fdb 25.6%, white)",
+          "color-mix(in oklch, #174fdb 8%, white)"
+        ]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Red",
+        "canonical": "#df203b",
+        "tonalRamp": [
+          "color-mix(in oklch, #df203b 24%, black)",
+          "color-mix(in oklch, #df203b 41.6%, black)",
+          "color-mix(in oklch, #df203b 60.800000000000004%, black)",
+          "color-mix(in oklch, #df203b 78.4%, black)",
+          "color-mix(in oklch, #df203b 64%, white)",
+          "color-mix(in oklch, #df203b 44.800000000000004%, white)",
+          "color-mix(in oklch, #df203b 25.6%, white)",
+          "color-mix(in oklch, #df203b 8%, white)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#101d38",
+        "tonalRamp": [
+          "color-mix(in oklch, #101d38 24%, black)",
+          "color-mix(in oklch, #101d38 41.6%, black)",
+          "color-mix(in oklch, #101d38 60.800000000000004%, black)",
+          "color-mix(in oklch, #101d38 78.4%, black)",
+          "color-mix(in oklch, #101d38 64%, white)",
+          "color-mix(in oklch, #101d38 44.800000000000004%, white)",
+          "color-mix(in oklch, #101d38 25.6%, white)",
+          "color-mix(in oklch, #101d38 8%, white)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#dce3ef",
+        "tonalRamp": [
+          "color-mix(in oklch, #dce3ef 24%, black)",
+          "color-mix(in oklch, #dce3ef 41.6%, black)",
+          "color-mix(in oklch, #dce3ef 60.800000000000004%, black)",
+          "color-mix(in oklch, #dce3ef 78.4%, black)",
+          "color-mix(in oklch, #dce3ef 64%, white)",
+          "color-mix(in oklch, #dce3ef 44.800000000000004%, white)",
+          "color-mix(in oklch, #dce3ef 25.6%, white)",
+          "color-mix(in oklch, #dce3ef 8%, white)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft",
+        "canonical": "#586983",
+        "tonalRamp": [
+          "color-mix(in oklch, #586983 24%, black)",
+          "color-mix(in oklch, #586983 41.6%, black)",
+          "color-mix(in oklch, #586983 60.800000000000004%, black)",
+          "color-mix(in oklch, #586983 78.4%, black)",
+          "color-mix(in oklch, #586983 64%, white)",
+          "color-mix(in oklch, #586983 44.800000000000004%, white)",
+          "color-mix(in oklch, #586983 25.6%, white)",
+          "color-mix(in oklch, #586983 8%, white)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "color-mix(in oklch, #ffffff 24%, black)",
+          "color-mix(in oklch, #ffffff 41.6%, black)",
+          "color-mix(in oklch, #ffffff 60.800000000000004%, black)",
+          "color-mix(in oklch, #ffffff 78.4%, black)",
+          "color-mix(in oklch, #ffffff 64%, white)",
+          "color-mix(in oklch, #ffffff 44.800000000000004%, white)",
+          "color-mix(in oklch, #ffffff 25.6%, white)",
+          "color-mix(in oklch, #ffffff 8%, white)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Canvas",
+        "canonical": "#f6f8fc",
+        "tonalRamp": [
+          "color-mix(in oklch, #f6f8fc 24%, black)",
+          "color-mix(in oklch, #f6f8fc 41.6%, black)",
+          "color-mix(in oklch, #f6f8fc 60.800000000000004%, black)",
+          "color-mix(in oklch, #f6f8fc 78.4%, black)",
+          "color-mix(in oklch, #f6f8fc 64%, white)",
+          "color-mix(in oklch, #f6f8fc 44.800000000000004%, white)",
+          "color-mix(in oklch, #f6f8fc 25.6%, white)",
+          "color-mix(in oklch, #f6f8fc 8%, white)"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Tint",
+        "canonical": "#eaf1ff",
+        "tonalRamp": [
+          "color-mix(in oklch, #eaf1ff 24%, black)",
+          "color-mix(in oklch, #eaf1ff 41.6%, black)",
+          "color-mix(in oklch, #eaf1ff 60.800000000000004%, black)",
+          "color-mix(in oklch, #eaf1ff 78.4%, black)",
+          "color-mix(in oklch, #eaf1ff 64%, white)",
+          "color-mix(in oklch, #eaf1ff 44.800000000000004%, white)",
+          "color-mix(in oklch, #eaf1ff 25.6%, white)",
+          "color-mix(in oklch, #eaf1ff 8%, white)"
+        ]
+      },
+      "green": {
+        "role": "tertiary",
+        "displayName": "Green",
+        "canonical": "#116641",
+        "tonalRamp": [
+          "color-mix(in oklch, #116641 24%, black)",
+          "color-mix(in oklch, #116641 41.6%, black)",
+          "color-mix(in oklch, #116641 60.800000000000004%, black)",
+          "color-mix(in oklch, #116641 78.4%, black)",
+          "color-mix(in oklch, #116641 64%, white)",
+          "color-mix(in oklch, #116641 44.800000000000004%, white)",
+          "color-mix(in oklch, #116641 25.6%, white)",
+          "color-mix(in oklch, #116641 8%, white)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "brand": {
+        "displayName": "Brand",
+        "purpose": "Wordmark"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Thai interface text"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Team names"
+      }
+    },
+    "shadows": [
+      {
+        "name": "crest",
+        "value": "0 3px 12px #1329541c",
+        "purpose": "Team crest"
+      },
+      {
+        "name": "menu",
+        "value": "0 12px 40px #14224324",
+        "purpose": "Account menu"
+      }
+    ],
+    "motion": [
+      {
+        "name": "controls",
+        "value": "0.16s",
+        "purpose": "Button and link transitions"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "two-column",
+        "value": "980px"
+      },
+      {
+        "name": "bottom-nav",
+        "value": "790px"
+      },
+      {
+        "name": "single-column",
+        "value": "620px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary",
+      "kind": "button",
+      "refersTo": "primary",
+      "description": "Create a team",
+      "html": "<button class=\"ds-primary\">สร้างทีม</button>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;box-sizing:border-box;background:#174fdb;color:#ffffff;font:600 15px/1.55 \"Noto Sans Thai\",sans-serif;padding:10px 19px;min-height:44px;border:none;border-radius:10px}.ds-primary:hover{background:#0f40ba}.ds-primary:focus-visible{outline:3px solid #679dff;outline-offset:3px}.ds-primary:active{transform:scale(.98)}.ds-primary:disabled{opacity:.5;cursor:not-allowed}"
+    },
+    {
+      "name": "Secondary",
+      "kind": "button",
+      "refersTo": "secondary",
+      "description": "Cancel an action",
+      "html": "<button class=\"ds-secondary\">ยกเลิก</button>",
+      "css": ".ds-secondary{display:inline-flex;align-items:center;box-sizing:border-box;background:#ffffff;color:#101d38;font:600 15px/1.55 \"Noto Sans Thai\",sans-serif;padding:10px 19px;min-height:44px;border:1px solid #dce3ef;border-radius:10px}.ds-secondary:hover{background:#dae7ff}.ds-secondary:focus-visible{outline:3px solid #679dff;outline-offset:3px}.ds-secondary:active{transform:scale(.98)}.ds-secondary:disabled{opacity:.5;cursor:not-allowed}"
+    },
+    {
+      "name": "Join",
+      "kind": "button",
+      "refersTo": "join",
+      "description": "Request a place",
+      "html": "<button class=\"ds-join\">ขอเข้าทีม</button>",
+      "css": ".ds-join{display:inline-flex;align-items:center;box-sizing:border-box;background:#eaf1ff;color:#174fdb;font:600 15px/1.55 \"Noto Sans Thai\",sans-serif;padding:7px 13px;min-height:37px;border:none;border-radius:10px}.ds-join:hover{background:#dae7ff}.ds-join:focus-visible{outline:3px solid #679dff;outline-offset:3px}.ds-join:active{transform:scale(.98)}.ds-join:disabled{opacity:.5;cursor:not-allowed}"
+    },
+    {
+      "name": "Filter",
+      "kind": "chip",
+      "refersTo": "filter",
+      "description": "Selected game filter",
+      "html": "<button class=\"ds-filter\" aria-pressed=\"true\">ทั้งหมด</button>",
+      "css": ".ds-filter{display:inline-flex;align-items:center;box-sizing:border-box;background:#174fdb;color:#ffffff;font:600 15px/1.55 \"Noto Sans Thai\",sans-serif;padding:0 18px;min-height:46px;border:none;border-radius:12px}.ds-filter:hover{background:#174fdb}.ds-filter:focus-visible{outline:3px solid #679dff;outline-offset:3px}.ds-filter:active{transform:scale(.98)}.ds-filter:disabled{opacity:.5;cursor:not-allowed}"
+    },
+    {
+      "name": "Search",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Find a team",
+      "html": "<input class=\"ds-search\" aria-label=\"ค้นหาทีม\" placeholder=\"ค้นหาทีม\">",
+      "css": ".ds-search{display:inline-flex;align-items:center;box-sizing:border-box;background:#ffffff;color:#101d38;font:600 15px/1.55 \"Noto Sans Thai\",sans-serif;padding:0 13px;min-height:44px;border:1px solid #dce3ef;border-radius:10px}.ds-search:hover{background:#fff}.ds-search:focus-visible{outline:3px solid #679dff;outline-offset:3px}.ds-search:active{border-color:#174fdb}.ds-search:disabled{opacity:.5;cursor:not-allowed}"
+    },
+    {
+      "name": "Recruiting",
+      "kind": "chip",
+      "refersTo": "recruiting",
+      "description": "Open roster status",
+      "html": "<span class=\"ds-recruiting\">เปิดรับสมาชิก</span>",
+      "css": ".ds-recruiting{display:inline-flex;align-items:center;box-sizing:border-box;background:#ffffff;color:#116641;font:600 12px/1.55 \"Noto Sans Thai\",sans-serif;padding:4px 10px;min-height:0px;border:none;border-radius:18px}.ds-recruiting::before{content:\"\";width:7px;height:7px;border-radius:50%;margin-right:6px;background:#13a36b}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The School Match Board",
+    "overview": "The banner pairs opposing players with bold Thai lettering. Below the artwork, dark names and aligned numbers make each team easy to compare in daylight.\n\nKeep game imagery inside the cover. The crest crosses onto the white roster so the team identity stays visible as the eye moves to vacancies.",
+    "keyCharacteristics": [
+      "Red and blue match photography",
+      "Thai labels and tabular numbers",
+      "White roster cards with overlapping crests"
+    ],
+    "dos": [
+      "Do pair the green recruitment dot with a written status.",
+      "Do preserve the 3px focus outline on buttons."
+    ],
+    "donts": [
+      "Don't place roster details over game artwork.",
+      "Don't shrink game filters to fit a narrow screen."
+    ],
+    "rules": [
+      {
+        "name": "The Selection Rule",
+        "body": "Use solid blue for the selected filter and a blue line for the current route.",
+        "section": "colors"
+      }
+    ]
+  }
+}
